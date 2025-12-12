@@ -1,0 +1,138 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+
+.nav {
+  background: #222;
+  padding: 14px 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.logout-btn {
+  background: red;
+  padding: 6px 15px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.logout-btn:hover {
+  opacity: 0.8;
+}
+
+
+.container {
+  width: 380px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 15px;
+}
+
+
+input, button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  background: black;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+
+.table-box {
+  width: 85%;
+  margin: 25px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.table-box h2 {
+  margin-bottom: 15px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: #f0f0f0;
+}
+
+
+.table-box button {
+  margin-right: 5px;
+  padding: 6px 12px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+
+.table-box button:first-child {
+  background: orange;
+}
+
+
+.table-box button:last-child {
+  background: red;
+}
+
+
+.save-btn {
+  background: green !important;
+}
+
+
+.cancel-btn {
+  background: gray !important;
+}
